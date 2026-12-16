@@ -47,8 +47,8 @@
   <a href="https://www.linkedin.com/in/md-naim-00a164381/">
     <img src="https://img.shields.io/badge/LinkedIn-Md%20Naim-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
   </a>
-  <a href="https://www.kaggle.com/mdnaimislam165436">
-    <img src="https://img.shields.io/badge/Kaggle-mdnaimislam165436-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle profile" />
+  <a href="https://www.kaggle.com/bynaim">
+    <img src="https://img.shields.io/badge/Kaggle-bynaim-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle profile" />
   </a>
   <a href="mailto:mdnaim2568@gmail.com">
     <img src="https://img.shields.io/badge/Email-mdnaim2568%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Naim" />

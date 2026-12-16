@@ -274,7 +274,7 @@
 ## Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/by-naim/naimNB/output/github-snake-dark.svg" alt="GitHub contribution snake animation" />
+  <img src="https://raw.githubusercontent.com/by-naim/by-naim/output/github-snake-dark.svg" alt="GitHub contribution snake animation" />
 </p>
 
 ---
@@ -283,8 +283,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/by-naim/naimNB/main/profile-3d-contrib/profile-night-green.svg">
-    <img width="850" src="https://raw.githubusercontent.com/by-naim/naimNB/main/profile-3d-contrib/profile-green.svg" alt="Naim's 3D contribution graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/by-naim/by-naim/main/profile-3d-contrib/profile-night-green.svg">
+    <img width="850" src="https://raw.githubusercontent.com/by-naim/by-naim/main/profile-3d-contrib/profile-green.svg" alt="Naim's 3D contribution graph" />
   </picture>
 </p>
 
